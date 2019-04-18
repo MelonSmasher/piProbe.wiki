@@ -16,6 +16,10 @@ The case is obviously no required, but probably a good idea for a real world dep
 
 ## Installation
 
+**Before you begin:**
+* Install the Pi into it's case
+* Install the probe you've chosen, this is the GPIO Pinout configuration that I used: [GPIO Pinout](GIO-Pinout)
+
 ### Balena Installation (recommended)
 
 This project is configured so that it can be easily deployed to a fleet of RaspberryPi 3/3+ nodes.
