@@ -3,6 +3,7 @@
 * Install the probe you've chosen, this is the GPIO Pinout configuration that I used: [GPIO Pinout](GIO-Pinout)
 * Install [balenaEtacher](https://www.balena.io/etcher/) on the computer you'll use to flash the SD card
 * Ensure that you have created an account at [Balena.io](https://balena.io)
+* Ensure you have the [balina-cli](https://www.balena.io/docs/reference/cli/#npm-install) installed
 
 ## Balena Installation
 
@@ -30,4 +31,20 @@ After the image has downloaded, open balenaEtcher, select the image zip file, en
 ![](https://www.balena.io/blog/content/images/2018/11/image11.gif)
 ##### [GIF credit](https://www.balena.io/blog/deploy-network-wide-ad-blocking-with-pi-hole-and-a-raspberry-pi/)
 
+Once the image has flashed, insert the SD card into your Pi and turn it on. You'll see it populate in the devices section of your dashboard.
 
+### Deploy the project
+
+Authorize the `balena-cli` with your account. You only need to do this the first time you use the `belena-cli`.
+
+![](https://i.imgur.com/KwcXor7.gif)
+
+Clone this repo to your machine, enter that directory and checkout to the latest tag. Then deploy piProbe to your application, in my example the application name is `PiProbes`.
+
+```bash
+git clone https://github.com/MelonSmasher/piProbe.git && cd piProbe;
+git checkout $(git describe --tags `git rev-list --tags --max-count=1`);
+balena deploy PiProbes;
+```
+
+![](https://i.imgur.com/4cb0vAJ.gif)
