@@ -48,3 +48,34 @@ balena deploy PiProbes;
 ```
 
 ![](https://i.imgur.com/4cb0vAJ.gif)
+
+### Configure your Application
+
+From the Balena console configure your fleet service variables (not device service variables). Add the following variables:
+
+#### Fleet Service Variables
+
+| Service | Name                | Required | Default Value | Valid Values               | Description                                        | 
+|---------|---------------------|----------|---------------|----------------------------|----------------------------------------------------| 
+| piProbe | INFLUXDB_HOST       | Yes      | ""            | STRING                     | The ip or hostname of your InfluxDB server         | 
+| piProbe | INFLUXDB_PORT       | No       | 8086          | INT                        | The port InfluxDB is listening on                  | 
+| piProbe | INFLUXDB_USER       | No       | ""            | STRING                     | The InfluxDB user used to authenticate             | 
+| piProbe | INFLUXDB_PASSWORD   | No       | ""            | STRING                     | The InfluxDB user password                         | 
+| piProbe | INFLUXDB_DB         | Yes      | False         | STRING                     | The db name where the measurements will be stored  | 
+| piProbe | INFLUXDB_INTERVAL   | No       | 10            | INT                        | The interval to measure data and write to InfluxDB | 
+| piProbe | INFLUXDB_SSL        | No       | False         | STRING: Yes/No             | Should the client use ssl to connect to InfluxDB?  | 
+| piProbe | INFLUXDB_SSL_VERIFY | No       | False         | STRING: Yes/No             | Should the client verify ssl to certs on InfluxDB? | 
+| piProbe | GPIO_PIN            | No       | 4             | INT                        | The GPIO 1-Wire pin                                | 
+| piProbe | GPIO_SENSOR         | Yes      | ""            | STRING: DHT11/DHT22/AM2302 | The sensor model                                   | 
+
+Next navigate back to your devices, select your Pi, and click on Service Variables. From here you'll fill out the `INFLUXDB_LOCATION_TAG` for this device. This lets you know where the device is physically located when you query the database. The value can be any string.
+
+#### Device Service Variables
+
+| Service | Name                | Required | Default Value | Valid Values               | Description                                        | 
+|---------|---------------------|----------|---------------|----------------------------|----------------------------------------------------| 
+| piProbe | INFLUXDB_LOCATION_TAG       | Yes      | ""            | STRING             |where is this probe? `living room`, `the moon`, `Winterfel`? Fill this out so you know where the probe is.
+
+![](https://i.imgur.com/52rAPh4.gif)
+
+After Filling out the variables, the piProbe service will restart automatically on your device and it will begin reporting to your InfluxDB server!
