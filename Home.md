@@ -1,6 +1,6 @@
 Welcome to the piProbe wiki!
 
-## Requirements
+## Hardware Requirements
 
 This project has a few hardware requirements, this is what I used.
 
