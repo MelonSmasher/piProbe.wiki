@@ -1,3 +1,5 @@
+# piProbe wiki
+
 Welcome to the piProbe wiki!
 
 ## Hardware Requirements
@@ -11,6 +13,8 @@ This project has a few hardware requirements, this is what I used.
 * [Raspberry Pi 3 b+ Case, iUniker Raspberry Pi 3 Model B+](https://www.amazon.com/dp/B07D5FVLGN/ref=cm_sw_em_r_mt_dp_U_yflTCbY9HS4SZ)
 
 The case is obviously no required, but probably a good idea for a real world deployment.
+
+**Note: The DHT11 and DHT22 probes require that you solder a resistor onto the probe. The AM2302 is a DHT22 with the resistor already attached, so it does not require any soldering.**
 
 ## Installation
 
