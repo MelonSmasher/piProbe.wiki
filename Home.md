@@ -1,5 +1,3 @@
-# piProbe wiki
-
 Welcome to the piProbe wiki!
 
 ## Hardware Requirements
