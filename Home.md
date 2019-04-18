@@ -19,6 +19,7 @@ The case is obviously no required, but probably a good idea for a real world dep
 ## Before you begin:
 * Install the Pi into it's case
 * Install the probe you've chosen, this is the GPIO Pinout configuration that I used: [GPIO Pinout](GIO-Pinout)
+* Install [balenaEtacher](https://www.balena.io/etcher/)
 * If you plan on using Balena, ensure that you have created an account at [Balena.io](https://balena.io)
 
 ### Balena Installation (recommended)
