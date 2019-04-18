@@ -1,10 +1,24 @@
 Welcome to the piProbe wiki!
 
+## Requirements
+
+This project has a few hardware requirements, this is what I used.
+
+* [SanDisk 16GB Ultra microSDXC Class 10](https://www.amazon.com/dp/B073K14CVB/ref=cm_sw_em_r_mt_dp_U_pflTCb54VR2DF)
+* [HiLetgo DHT22/AM2302 Digital Temperature And Humidity Sensor Module](https://www.amazon.com/dp/B01N9BA0O4/ref=cm_sw_em_r_mt_dp_U_mflTCbRQ7YWK0)
+* [Raspberry Pi 3 B+](https://www.amazon.com/dp/B07BDR5PDW/ref=cm_sw_em_r_mt_dp_U_tflTCbA0R9PAX)
+* [Raspberry Pi 3 Model B/B+ Plus Power Supply 5V 3A](https://www.amazon.com/dp/B075XMTQJC/ref=cm_sw_em_r_mt_dp_U_uflTCbZNS8QSN)
+* [Raspberry Pi 3 b+ Case, iUniker Raspberry Pi 3 Model B+](https://www.amazon.com/dp/B07D5FVLGN/ref=cm_sw_em_r_mt_dp_U_yflTCbY9HS4SZ)
+
+The case is obviously no required, but probably a good idea for a real world deployment.
+
 ## Installation
 
 ### Balena Installation (recommended)
+
 This project is configured so that it can be easily deployed to a fleet of RaspberryPi 3/3+ nodes.
 
 ### Manual Installation
+
 You can also manually install piProbe. This option will require more upkeep.
  
