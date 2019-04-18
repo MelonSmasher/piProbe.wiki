@@ -21,6 +21,7 @@ The case is obviously no required, but probably a good idea for a real world dep
 * Install the probe you've chosen, this is the GPIO Pinout configuration that I used: [GPIO Pinout](GIO-Pinout)
 * Install [balenaEtacher](https://www.balena.io/etcher/) on the computer you'll use to flash the SD card
 * If you plan on using Balena, ensure that you have created an account at [Balena.io](https://balena.io)
+* If you plan on using Balena, ensure you have the [balina-cli](https://www.balena.io/docs/reference/cli/#npm-install) installed
 
 ### Balena Installation (recommended)
 
