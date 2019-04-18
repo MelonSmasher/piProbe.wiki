@@ -26,7 +26,11 @@ The case is obviously no required, but probably a good idea for a real world dep
 
 This project is configured so that it can be easily deployed to a fleet of RaspberryPi 3/3+ nodes.
 
+Click here: [Balena Installation](Balena-Installation)
+
 ### Manual Installation
 
 You can also manually install piProbe. This option will require more upkeep.
+
+Click here: [Manual Installation](Manual-Installation)
  
