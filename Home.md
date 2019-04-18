@@ -23,6 +23,8 @@ The case is obviously no required, but probably a good idea for a real world dep
 * If you plan on using Balena, ensure that you have created an account at [Balena.io](https://balena.io)
 * If you plan on using Balena, ensure you have the [balina-cli](https://www.balena.io/docs/reference/cli/#npm-install) installed
 
+**Both methods assume you have an InfluxDB instance up and running somewhere on your network.** Setting up InfluxDB is outside the scope of this Wiki.
+
 ### Balena Installation (recommended)
 
 This project is configured so that it can be easily deployed to a fleet of RaspberryPi 3/3+ nodes.
