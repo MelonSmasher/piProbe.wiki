@@ -28,12 +28,14 @@ The case is obviously no required, but probably a good idea for a real world dep
 ### Balena Installation (recommended)
 
 This project is configured so that it can be easily deployed to a fleet of RaspberryPi 3/3+ nodes.
+This is by far the lightest weight option. I've been able to cut the container down to 32mb!
 
 Click here: [Balena Installation](Balena-Installation)
 
 ### Manual Installation
 
-You can also manually install piProbe. This option will require more upkeep.
+You can also manually install piProbe.
+This option will require more upkeep, and is a much heavier option to setup.
 
 Click here: [Manual Installation](Manual-Installation)
  
